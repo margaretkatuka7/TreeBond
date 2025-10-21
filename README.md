@@ -1,4 +1,3 @@
-
 ## Overview
 
 TreeBond DAO is a blockchain-based system for financing and tracking long-term reforestation projects through tokenized tree bonds. The platform allows investors to purchase bonds that fund tree planting initiatives while providing transparent tracking of environmental impact and financial returns.
